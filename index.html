@@ -658,11 +658,11 @@
                     </div>
                 </div>
                 <div class="sig-card">
-                    <img class="sig-img" src="https://images.unsplash.com/photo-1612966608997-30dad5fa74d0?auto=format&fit=crop&w=500&q=80" alt="Cheese Maggi">
+                    <img class="sig-img" src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=500&q=80" alt="Loaded Cheese Maggi Showcase">
                     <div class="sig-body">
                         <div class="sig-meta"><span class="badge" style="font-size:0.7rem;">Maggi</span><span class="price-tag">₹85</span></div>
                         <h3>Loaded Cheese Maggi</h3>
-                        <p>Classic Indian street-style yellow noodles tossed in double spice masala mix and blanketed with premium grated melting cheese block.</p>
+                        <p>Classic street-style noodles tossed in signature spice masala, packed with fresh vegetables, and blanketed under a thick, rich layer of melting grated cheese.</p>
                     </div>
                 </div>
                 <div class="sig-card">
@@ -922,8 +922,8 @@
             const buttons = document.querySelectorAll('.tab-btn');
             buttons.forEach(btn => btn.classList.remove('active'));
             
-            if(event && event.target) {
-                event.target.classList.add('active');
+            if(window.event && window.event.target && window.event.target.classList) {
+                window.event.target.classList.add('active');
             }
 
             const targetBox = document.getElementById('menu-target-box');
